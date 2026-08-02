@@ -1,0 +1,44 @@
+# ---- Java / Maven ----
+target/
+*.jar
+*.war
+!maven-wrapper.jar
+hs_err_pid*.log
+replay_pid*.log
+
+# ---- Node ----
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ---- ML model weights (downloaded, not committed) ----
+*.pt
+*.onnx
+*.pkl
+
+# ---- Runtime data ----
+uploads/
+storage/
+logs/
+*.log
+
+# ---- Environment ----
+.env
+.env.*
+!.env.example
+
+# ---- Editors / OS ----
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+desktop.ini
+Thumbs.db

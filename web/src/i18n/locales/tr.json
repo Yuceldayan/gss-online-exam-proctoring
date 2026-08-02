@@ -1,0 +1,675 @@
+{
+  "common": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "success": "Başarılı",
+    "refresh": "Yenile",
+    "back": "Geri",
+    "submit": "Gönder",
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "clear": "Temizle",
+    "close": "Kapat",
+    "show": "Göster",
+    "hide": "Gizle",
+    "yes": "Evet",
+    "no": "Hayır"
+  },
+  "roles": {
+    "ADMIN": "Yönetici",
+    "TEACHER": "Öğretim Görevlisi",
+    "STUDENT": "Öğrenci",
+    "GUEST": "Misafir"
+  },
+  "nav": {
+    "sections": {
+      "main": "Ana Menü",
+      "student": "Öğrenci İşlemleri",
+      "teacher": "Öğretim Görevlisi",
+      "admin": "Sistem Yönetimi"
+    },
+    "dashboard": "Kontrol Paneli",
+    "myExams": "Sınavlarım",
+    "myFace": "Yüz Kaydım",
+    "questionBank": "Soru Bankası",
+    "examManagement": "Sınav Yönetimi",
+    "assessment": "Değerlendirme",
+    "adminPanel": "Yönetim Paneli",
+    "profile": "Profilim",
+    "settings": "Ayarlar",
+    "logout": "Çıkış Yap",
+    "darkMode": "Koyu Tema",
+    "lightMode": "Açık Tema",
+    "language": "Dil",
+    "appTitle": "GSS",
+    "appSubtitle": "Genel Sınav Sistemi",
+    "loadingUser": "Yükleniyor..."
+  },
+  "pageTitles": {
+    "dashboard": "Kontrol Paneli",
+    "profile": "Profilim",
+    "settings": "Ayarlar",
+    "myExams": "Sınavlarım",
+    "myFace": "Yüz Kaydım",
+    "adminPanel": "Yönetim Paneli",
+    "adminFaceEnrollments": "Yüz Kayıt Yönetimi",
+    "teacherQuestions": "Soru Bankası",
+    "teacherExams": "Sınav Yönetimi",
+    "teacherAssessments": "Değerlendirme & Notlandırma",
+    "default": "Genel Sınav Sistemi"
+  },
+  "dashboard": {
+    "welcome": "Hoş geldin",
+    "intro": "Rolüne göre en sık kullanılan ekranlara aşağıdan tek tıkla gidebilirsin.",
+    "stats": {
+      "session": "Oturum",
+      "sessionActive": "Aktif",
+      "role": "Rol",
+      "activeExams": "Aktif Sınav",
+      "activeExamsValue": "{{count}} aktif"
+    },
+    "quickActions": {
+      "title": "Hızlı Aksiyonlar",
+      "admin": {
+        "panel": {
+          "title": "Yönetim Paneli",
+          "desc": "Kullanıcı yönetimi, roller ve sistem ayarları"
+        },
+        "faceEnrollments": {
+          "title": "Yüz Kayıt Onayları",
+          "desc": "Bekleyen yüz kayıt başvurularını incele"
+        }
+      },
+      "teacher": {
+        "exams": {
+          "title": "Sınav Yönetimi",
+          "desc": "Sınav oluştur, soru ekle/çıkar, yayınla/kapat"
+        },
+        "questions": {
+          "title": "Soru Bankası",
+          "desc": "Soru + şık + görsel + kod bloğu ekle/düzenle"
+        },
+        "assessments": {
+          "title": "Değerlendirme",
+          "desc": "Öğrenci yanıtlarını incele ve notlandır"
+        }
+      },
+      "student": {
+        "exams": {
+          "title": "Sınavlarım",
+          "desc": "Atanmış sınavlarını gör, zamanı gelince sınava gir"
+        },
+        "faceEnrollment": {
+          "title": "Yüz Kaydım",
+          "desc": "Yüz tanıma kayıt durumunu görüntüle ve güncelle"
+        }
+      }
+    },
+    "studentExams": {
+      "title": "Sınavlarım",
+      "loading": "Sınavlar yükleniyor...",
+      "loadError": "Sınavlar alınamadı.",
+      "columns": {
+        "active": "Aktif",
+        "upcoming": "Yaklaşan",
+        "past": "Geçmiş",
+        "emptyActive": "Şu an aktif sınav yok.",
+        "emptyUpcoming": "Yakında sınav yok.",
+        "emptyPast": "Geçmiş sınav yok."
+      },
+      "actions": {
+        "enter": "Sınava Gir",
+        "resume": "Devam Et",
+        "submitted": "Gönderildi",
+        "expired": "Süresi Doldu",
+        "waiting": "Zamanı Bekle",
+        "starting": "Başlıyor..."
+      },
+      "fields": {
+        "start": "Başlangıç",
+        "end": "Bitiş"
+      }
+    }
+  },
+  "login": {
+    "title": "GSS Panel",
+    "subtitle": "Güvenli giriş • Rol tabanlı erişim",
+    "usernameLabel": "Kullanıcı adı / Öğrenci no",
+    "passwordLabel": "Şifre",
+    "submit": "Giriş Yap",
+    "submitting": "Giriş yapılıyor...",
+    "forgotPassword": "Şifremi unuttum",
+    "themeLabel": "Tema",
+    "testAccountsTitle": "Test Hesapları",
+    "testAccountsDesc": "admin_test1 / teacher_test1 / öğrenci numarası — şifre: <b>123456</b>",
+    "support": "Destek",
+    "workingHours": "Çalışma saatleri",
+    "lightTheme": "Açık tema",
+    "darkTheme": "Koyu tema",
+    "errors": {
+      "usernameRequired": "Kullanıcı adı boş olamaz",
+      "usernameMin": "En az 3 karakter",
+      "passwordRequired": "Şifre boş olamaz",
+      "passwordShort": "Şifre çok kısa",
+      "capsLockOn": "Caps Lock açık olabilir",
+      "tokenError": "Token alınamadı (backend response formatını kontrol et)",
+      "loginFailed": "Giriş başarısız. Backend response formatını kontrol et."
+    }
+  },
+  "forgotPassword": {
+    "title": "Şifremi Unuttum",
+    "subtitle": "Admin onaylı şifre sıfırlama",
+    "description": "Kullanıcı adını <b>(ADMIN/TEACHER için)</b> veya öğrenci numaranı <b>(STUDENT için)</b> gir. Talebin admin onayına gönderilecek. Admin onayladığında şifren <b>123456</b>'ya sıfırlanır ve tekrar giriş yapıp kendi şifreni belirleyebilirsin.",
+    "identifierLabel": "Kullanıcı adı / Öğrenci numarası",
+    "submit": "Talep Gönder",
+    "submitting": "Gönderiliyor...",
+    "backToLogin": "Giriş Sayfasına Dön",
+    "successTitle": "Talebin Alındı",
+    "successMessage": "Şifre sıfırlama talebin admin'e iletildi. Onaylandığında şifren <b>123456</b>'ya sıfırlanacak ve giriş yapabileceksin. Giriş yaptıktan sonra profil ayarlarından yeni şifreni belirleyebilirsin.",
+    "newRequest": "Yeni Talep Gönder",
+    "securityNoteTitle": "Güvenlik notu",
+    "securityNoteText": "KVKK ve güvenlik politikası gereği şifre sıfırlama talepleri admin onayından geçer. Talep mesajı, kullanıcı sistemde olsa da olmasa da aynı şekilde gösterilir.",
+    "errors": {
+      "identifierRequired": "Kullanıcı adı veya öğrenci numarası boş olamaz",
+      "identifierMin": "En az 3 karakter",
+      "submitFailed": "İstek başarısız oldu. Lütfen tekrar deneyin."
+    }
+  },
+  "profile": {
+    "title": "Profilim",
+    "loading": "Profil yükleniyor...",
+    "openSettings": "Ayarlar",
+    "accountInfo": "Hesap Bilgileri",
+    "fields": {
+      "fullName": "Ad Soyad",
+      "username": "Kullanıcı Adı",
+      "studentNumber": "Öğrenci Numarası",
+      "role": "Rol",
+      "userId": "Kullanıcı ID"
+    },
+    "changePassword": {
+      "title": "Şifre Değiştir",
+      "subtitle": "Güvenliğin için periyodik olarak değiştir",
+      "currentPassword": "Mevcut Şifre",
+      "newPassword": "Yeni Şifre",
+      "newPasswordConfirm": "Yeni Şifre (Tekrar)",
+      "newPasswordHelper": "En az 6 karakter",
+      "submit": "Şifreyi Güncelle",
+      "submitting": "Güncelleniyor...",
+      "clear": "Temizle",
+      "success": "Şifren başarıyla güncellendi.",
+      "errors": {
+        "currentRequired": "Mevcut şifrenizi girin.",
+        "newRequired": "Yeni şifrenizi girin.",
+        "newShort": "Yeni şifre en az 6 karakter olmalı.",
+        "newSameAsOld": "Yeni şifre eskisiyle aynı olamaz.",
+        "confirmMismatch": "Yeni şifre tekrarı eşleşmiyor.",
+        "submitFailed": "Şifre güncellenemedi. Lütfen tekrar deneyin.",
+        "passwordMismatch": "Şifreler eşleşmiyor"
+      }
+    },
+    "stats": {
+      "loading": "İstatistikler yükleniyor...",
+      "admin": {
+        "totalUsers": "Toplam Kullanıcı",
+        "totalUsersBreakdown": "{{admins}} admin · {{teachers}} öğretmen · {{students}} öğrenci",
+        "pendingFaceEnrollments": "Bekleyen Yüz Kayıt",
+        "pendingFaceEnrollmentsDesc": "Onay bekliyor",
+        "pendingPasswordResets": "Şifre Talebi",
+        "pendingPasswordResetsDesc": "Bekleyen",
+        "totalExams": "Toplam Sınav",
+        "totalExamsDesc": "Sistem genelinde"
+      },
+      "teacher": {
+        "myExamsTotal": "Toplam Sınav",
+        "myExamsTotalDesc": "Sistemdeki sınavlar",
+        "myExamsActive": "Aktif Sınav",
+        "myExamsActiveDesc": "Devam eden",
+        "myQuestionsTotal": "Soru Bankası",
+        "myQuestionsTotalDesc": "Kayıtlı soru"
+      },
+      "student": {
+        "myAssignmentsTotal": "Atanan Sınav",
+        "myAssignmentsTotalDesc": "Toplam",
+        "myAssignmentsCompleted": "Tamamlanan",
+        "myAssignmentsCompletedDesc": "Bitirilen sınav",
+        "faceEnrollment": "Yüz Kayıt",
+        "faceEnrollmentDesc": "Mevcut durum",
+        "faceStatus": {
+          "APPROVED": "Onaylı",
+          "PENDING": "Beklemede",
+          "REJECTED": "Reddedildi",
+          "NONE": "Yapılmadı"
+        }
+      }
+    }
+  },
+  "settings": {
+    "header": "Genel Ayarlar",
+    "title": "Ayarlar",
+    "subtitle": "Uygulama tercihlerini ve hesap güvenliğini bu sayfadan yönet",
+    "appearance": {
+      "title": "Görünüm",
+      "subtitle": "Açık veya koyu tema seç",
+      "themeMode": "Tema Modu",
+      "current": "Mevcut",
+      "light": "Açık",
+      "dark": "Koyu"
+    },
+    "language": {
+      "title": "Dil",
+      "subtitle": "Arayüz dili",
+      "interfaceLanguage": "Arayüz Dili",
+      "current": "Mevcut",
+      "turkish": "Türkçe",
+      "english": "English",
+      "changed": "Dil değiştirildi"
+    },
+    "account": {
+      "title": "Hesap",
+      "subtitle": "Güvenlik ve hesap işlemleri",
+      "changePassword": "Şifre Değiştir",
+      "changePasswordDesc": "Hesap güvenliğin için periyodik olarak güncelle",
+      "goToProfile": "Profilim'e Git",
+      "deleteAccount": "Hesabı Sil",
+      "deleteAccountDesc": "KVKK kapsamında verilerin tamamen kaldırılması için sistem yöneticisi onayı gerekir",
+      "deleteAccountAction": "Talep Oluştur",
+      "deleteAccountAlert": "Hesabınızı silmek için sistem yöneticisi ile iletişime geçmeniz gerekir.\n\nKVKK uyarınca verileriniz arşivlenir, kalıcı olarak silinmesi için yazılı talep gereklidir."
+    }
+  },
+  "examLobby": {
+    "steps": {
+      "consent": "KVKK Rıza",
+      "devices": "Cihaz Kontrolü",
+      "identity": "Kimlik Doğrulama",
+      "start": "Başlat"
+    },
+    "enrollment": {
+      "checking": "Yüz kayıt durumu kontrol ediliyor...",
+      "errorTitle": "Yüz Kayıt Durumu Kontrol Edilemedi",
+      "errorDesc": "Sunucuya bağlanırken bir sorun oluştu. Ağ bağlantınızı kontrol edip tekrar deneyin. Sorun devam ederse profil sayfanızdan yüz kaydınızı kontrol edin.",
+      "retry": "Tekrar Dene"
+    },
+    "backToExams": "Sınavlarıma Dön",
+    "title": "Sınav Öncesi Hazırlık",
+    "intro": "Sınava başlamadan önce 4 adımı tamamlamanız gerekiyor. Süre, son adımda \"Sınava Başla\"ya bastığınızda işlemeye başlar.",
+    "consent": {
+      "title": "KVKK Aydınlatma ve Açık Rıza Metni",
+      "asDataSubject": "Veri sahibi olarak,",
+      "intro": "Bu çevrimiçi sınav sürecinde, sınav güvenliğinin sağlanması ve kopya/sahtekarlık girişimlerinin tespit edilmesi amacıyla aşağıdaki kişisel verilerimin işleneceğini kabul ediyorum:",
+      "dataPoints": {
+        "webcam": "Webcam görüntüm (sınav süresince periyodik fotoğraflar)",
+        "mic": "Mikrofon ses seviyesi (ses tespiti için, ham kayıt değil)",
+        "browser": "Tarayıcı / sekme / pencere davranışlarım",
+        "network": "IP adresim ve tarayıcı bilgilerim",
+        "face": "Kimlik doğrulama amacıyla referans yüz fotoğrafım"
+      },
+      "policyPrefix": "Toplanan veriler ",
+      "policyEmphasis": "yalnızca sınav güvenliği amacıyla",
+      "policySuffix": " kullanılır ve sınav sonucu kesinleştikten 90 gün sonra silinir. Üçüncü taraflarla paylaşılmaz. KVKK Madde 11 kapsamında haklarımı öğrenmek için kurumla iletişime geçebilirim.",
+      "warning": "Onay vermezseniz sınava giremezsiniz.",
+      "checkbox": "Yukarıdaki rıza metnini okudum ve kabul ediyorum.",
+      "saving": "Kaydediliyor...",
+      "next": "Devam Et",
+      "saveError": "Rıza kaydedilemedi."
+    },
+    "devices": {
+      "title": "Cihaz ve İzin Kontrolü",
+      "camera": "Kamera",
+      "mic": "Mikrofon",
+      "fullscreen": "Tam ekran desteği",
+      "multiMonitor": "Birden fazla monitör algılandı — yan ekran kullanmak ihlal sayılır",
+      "singleMonitor": "Tek monitör",
+      "monitorAck": "Birden fazla monitör tespit edildi. Sınav sırasında yalnızca bu ekranı kullanacağımı, ikinci ekrana bakmanın güvenlik ihlali sayılacağını kabul ediyorum.",
+      "requesting": "İzinler isteniyor...",
+      "grantPermission": "Kamera ve Mikrofon İzni Ver",
+      "next": "Devam Et",
+      "permissionError": "Kamera/mikrofon izni verilmedi. Sınava devam edebilmek için izin vermelisiniz. Tarayıcı ayarlarından izin verip tekrar deneyin.",
+      "rowStatus": {
+        "ok": "Tamam",
+        "warning": "Dikkat",
+        "pending": "Henüz yapılmadı"
+      }
+    },
+    "identity": {
+      "title": "Kimlik Doğrulama",
+      "instruction": "Yüzünüzü kameranın merkezine yerleştirin, iyi aydınlatılmış bir yerde olun ve \"Fotoğraf Çek\" butonuna basın.",
+      "matchSuccess": "Kimlik doğrulandı. (Eşleşme skoru: {{score}}%)",
+      "matchFailed": "Eşleşme bulunamadı: {{reason}}",
+      "unknownReason": "bilinmiyor",
+      "retake": "Tekrar Çek",
+      "verifying": "Doğrulanıyor...",
+      "capture": "Fotoğraf Çek",
+      "cameraNotReady": "Kamera henüz hazır değil. Birkaç saniye bekleyip tekrar deneyin.",
+      "verifyError": "Kimlik doğrulama başarısız."
+    },
+    "start": {
+      "title": "Hazırsınız!",
+      "intro": "\"Sınava Başla\" butonuna bastığınızda tam ekrana geçilecek ve süreniz işlemeye başlayacak. Tam ekrandan çıkmak güvenlik ihlali olarak kaydedilir.",
+      "chips": {
+        "consent": "Rıza alındı",
+        "devices": "Kamera/Mikrofon",
+        "identity": "Kimlik doğrulandı"
+      },
+      "starting": "Başlatılıyor...",
+      "startExam": "Sınava Başla",
+      "fullscreenError": "Tam ekran açılamadı. Sayfayı yenileyip tekrar deneyin.",
+      "fullscreenNotSupported": "Tarayıcınız tam ekran modunu desteklemiyor. Lütfen güncel bir tarayıcı (Chrome/Firefox/Edge son sürüm) kullanın.",
+      "startError": "Sınav başlatılamadı."
+    }
+  },
+  "studentProfile": {
+    "title": "Profilim & Yüz Tanıma",
+    "subtitle": "Sınav güvenliği için yüz kayıt başvurusu ve şifre yönetimi",
+    "goBack": "Geri Dön",
+    "loadingStatus": "Kayıt durumu alınamadı.",
+    "statusBanner": {
+      "needApprovalTitle": "Sınava giriş için yüz kaydınızın onaylanması gerekiyor.",
+      "needApprovalDesc": "Kaydınız admin onayını bekliyor. Onaylandıktan sonra sınava girebilirsiniz.",
+      "rejectedTitle": "Yüz kaydınız reddedildi.",
+      "rejectedReasonLabel": "Sebep:",
+      "rejectedRetryAgain": "Lütfen yeniden başvurun.",
+      "rejectedRetryDesc": "Yeniden başvuru yapabilirsiniz.",
+      "notEnrolledTitle": "Sınava girebilmek için önce yüz kaydı yapmalısınız.",
+      "notEnrolledDesc": "Kimlik kartınızla birlikte selfie çekmeniz gerekecek.",
+      "noEnrollmentYet": "Henüz yüz kaydınız yok. Sınavlara girmek için kayıt yapmalısınız.",
+      "approvedTitle": "Yüz kaydınız onaylandı.",
+      "approvedDesc": "Sınavlara giriş yapabilirsiniz. İhtiyaç halinde aşağıdan yeniden kayıt başlatabilirsiniz.",
+      "pendingTitle": "Yüz kaydınız admin onayını bekliyor.",
+      "pendingScoreLabel": "Kimlik vs selfie benzerlik skoru:"
+    },
+    "enrollment": {
+      "sectionTitle": "Yüz Tanıma Kaydı",
+      "introPrefix": "Kayıt için ",
+      "introIdCard": "kimlik kartınız",
+      "introAnd": " ve ",
+      "introSelfie": "selfie",
+      "introSuffix": " çekeceğiz. Bu iki foto Python servisinde karşılaştırılır ve admin onayına gönderilir.",
+      "startNew": "Kayıt Başlat",
+      "startAgain": "Yeniden Kayıt Başlat",
+      "steps": {
+        "idCard": "Kimlik Kartı",
+        "selfie": "Selfie",
+        "preview": "Önizleme & Gönder"
+      },
+      "stepIdCard": {
+        "title": "1. Kimlik kartınızı kameraya tutun",
+        "desc": "Kimlik kartının fotoğraflı tarafı iyi aydınlatılmış olsun, yazılar okunabilsin. Kartı dikdörtgen çerçevenin içine yerleştirin."
+      },
+      "stepSelfie": {
+        "title": "2. Selfie çekin",
+        "desc": "Yüzünüz oval çerçevenin içinde olsun, gözleriniz kapalı ya da gözlüğünüz yansıyor olmasın. Aydınlık bir yerde olun."
+      },
+      "stepPreview": {
+        "title": "3. Önizleme — fotoları kontrol edin",
+        "info": "Gönderdiğinizde Python servisi iki yüzü karşılaştırır ve kaydınız admin onayına gönderilir. Onaylanana kadar sınavlara giremezsiniz."
+      },
+      "cards": {
+        "idCardTitle": "Kimlik Kartı",
+        "selfieTitle": "Selfie",
+        "noPhoto": "(foto yok)"
+      },
+      "actions": {
+        "cancel": "İptal",
+        "capture": "Çek",
+        "retake": "Tekrar Çek",
+        "next": "Devam",
+        "back": "Geri",
+        "submitting": "Gönderiliyor...",
+        "submit": "Onaya Gönder"
+      },
+      "cameraOff": "Kamera kapalı",
+      "errors": {
+        "bothRequired": "Her iki foto da gerekli.",
+        "cameraAccess": "Kameraya erişilemedi. Tarayıcı izinlerini kontrol edin: ",
+        "submitFailed": "Kayıt başarısız."
+      },
+      "successFallback": "Yüz kaydınız başarıyla oluşturuldu ve admin onayına gönderildi."
+    },
+    "changePassword": {
+      "title": "Şifre Değiştir",
+      "fields": {
+        "current": "Mevcut Şifre",
+        "new": "Yeni Şifre",
+        "confirm": "Yeni Şifre (Tekrar)",
+        "newHelper": "En az 6 karakter"
+      },
+      "submitting": "Güncelleniyor...",
+      "submit": "Şifreyi Güncelle",
+      "success": "Şifre başarıyla güncellendi.",
+      "errors": {
+        "allFieldsRequired": "Tüm alanları doldurun.",
+        "mismatch": "Yeni şifreler eşleşmiyor.",
+        "tooShort": "Yeni şifre en az 6 karakter olmalı.",
+        "submitFailed": "Şifre değiştirilemedi."
+      }
+    }
+  },
+  "teacherProctoringPanel": {
+    "loading": "Risk verileri yükleniyor...",
+    "loadError": "Risk verileri yüklenemedi.",
+    "refresh": "Yenile",
+    "header": {
+      "label": "Sınav Risk Paneli",
+      "examFallback": "Sınav #{{examId}}",
+      "studentCountAndSort": "{{count}} öğrenci · Risk skoruna göre sıralı"
+    },
+    "thresholdsLegend": "Risk eşikleri (server-side, açıklanabilir kural)",
+    "filters": {
+      "searchPlaceholder": "Öğrenci ara...",
+      "statusLabel": "Durum",
+      "statusAll": "Hepsi",
+      "sortLabel": "Sırala",
+      "sortRiskDesc": "Risk yüksek → düşük",
+      "sortRiskAsc": "Risk düşük → yüksek",
+      "sortEventCount": "Event sayısı",
+      "sortUsername": "İsim (A→Z)"
+    },
+    "table": {
+      "emptyNoData": "Bu sınav için henüz proctoring kaydı yok.",
+      "emptyFiltered": "Kriterlere uyan öğrenci bulunamadı.",
+      "headers": {
+        "student": "Öğrenci",
+        "riskScore": "Risk Skoru",
+        "status": "Durum",
+        "events": "Event",
+        "sessions": "Session",
+        "lastActivity": "Son Aktivite",
+        "action": "İşlem"
+      },
+      "studentIdLabel": "ID:",
+      "openDetail": "Detay panelini aç",
+      "footerCount": "{{shown}} / {{total}} öğrenci gösteriliyor · Satıra tıkla → detay"
+    },
+    "risk": {
+      "outOf200": "/ 200"
+    },
+    "summaryCard": {
+      "percentOfTotal": "Toplamın %{{pct}}'i"
+    },
+    "categoryCard": {
+      "countTimes": "{{count}} kez",
+      "noDetection": "Tespit yok",
+      "latest": "· En son: {{time}}"
+    },
+    "subtypeRow": {
+      "latest": "En son: {{time}}"
+    },
+    "status": {
+      "NORMAL": {
+        "label": "Normal",
+        "description": "Olağan davranış (0–49)"
+      },
+      "SUSPICIOUS": {
+        "label": "Şüpheli",
+        "description": "Dikkatli incele (50–99)"
+      },
+      "HIGH_RISK": {
+        "label": "Yüksek Risk",
+        "description": "Manuel inceleme gerekli (100–149)"
+      },
+      "CHEATING_LIKELY": {
+        "label": "Kopya İhtimali",
+        "description": "Sınav iptali değerlendirilmeli (150+)"
+      }
+    },
+    "severity": {
+      "critical": "Çok Yüksek",
+      "high": "Yüksek",
+      "medium": "Orta",
+      "low": "Düşük",
+      "info": "Log"
+    },
+    "eventCategories": {
+      "termination": {
+        "label": "Sınav Sonlandırma",
+        "description": "Güvenlik ihlali sınırı aşıldı, sınav otomatik kapatıldı"
+      },
+      "visual": {
+        "label": "Yüz Anomalileri",
+        "description": "Kameradan yüz tanıma ile tespit edilen ihlaller (InsightFace)"
+      },
+      "objects": {
+        "label": "Şüpheli Nesneler",
+        "description": "Kamerada tespit edilen yasak/şüpheli cihazlar (YOLOv8-OIV7)"
+      },
+      "navigation": {
+        "label": "Sayfa Dışına Çıkış",
+        "description": "Öğrenci sınav sayfasından uzaklaştı veya tam ekrandan çıktı"
+      },
+      "copy": {
+        "label": "Kopya Davranışı",
+        "description": "Kopyalama, kesme, yapıştırma veya bloklu kısayol denemesi"
+      },
+      "environment": {
+        "label": "Çevre Sesi",
+        "description": "Mikrofondan yüksek ses tespit edildi (konuşma, gürültü)"
+      },
+      "info": {
+        "label": "Bilgilendirme",
+        "description": "Düşük öncelikli kayıtlar (pencereye geri dönüş olayları)"
+      }
+    },
+    "eventTypes": {
+      "GAZE_DOWN_SUSPICIOUS":      "Aşağı bakıyor (telefon şüphesi)",
+"GAZE_AWAY_SUSPICIOUS":      "Yana bakıyor (ikinci ekran şüphesi)",
+      "FULLSCREEN_VIOLATION_TERMINATED": "Tam ekran ihlal sınırı aşıldı (3/3)",
+      "IDENTITY_MISMATCH": "Kimlik uyuşmadı (farklı kişi)",
+      "MULTI_FACE": "Birden fazla kişi tespit edildi",
+      "FACE_MISSING": "Yüz kamerada görünmüyor",
+      "PHONE_DETECTED": "Telefon kameraya göründü",
+      "TABLET_DETECTED": "Tablet kameraya göründü",
+      "HEADPHONES_DETECTED": "Kulaklık tespit edildi",
+      "FULLSCREEN_EXIT": "Tam ekrandan çıktı",
+      "FULLSCREEN_REENTER_FAILED": "Tam ekrana geri dönemedi (uyarıdan sonra)",
+      "WINDOW_BLUR": "Pencere odağını kaybetti (alt-tab vs.)",
+      "PAGE_HIDDEN": "Sekme değiştirildi veya minimize edildi",
+      "RIGHT_CLICK_ATTEMPT": "Sağ tık denemesi (menü açmaya çalıştı)",
+      "COPY_ATTEMPT": "Kopyalama denemesi (Ctrl+C)",
+      "PASTE_ATTEMPT": "Yapıştırma denemesi (Ctrl+V)",
+      "CUT_ATTEMPT": "Kesme denemesi (Ctrl+X)",
+      "KEYBOARD_SHORTCUT_BLOCKED": "Bloklu kısayol kullanmaya çalıştı (DevTools, vb.)",
+      "AUDIO_SPIKE": "Yüksek ses tespit edildi",
+      "LAPTOP_DETECTED": "Laptop/dizüstü bilgisayar tespit edildi",
+      "AUDIO_SUSTAINED_NOISE": "Sürekli gürültü tespit edildi (konuşma şüphesi)",
+      "AUDIO_MIC_OFF": "Mikrofon kapalı tespit edildi",
+      "WINDOW_FOCUS": "Pencereye geri döndü"
+    },
+    "verdict": {
+      "noEvents": "Bu öğrenci için henüz olay kaydı yok.",
+      "noViolations": "Bu öğrenci {{count}} olay üretti, ancak belirgin bir ihlal görülmüyor.{{suffix}}",
+      "studentTemplate": "Öğrenci {{actions}}.{{suffix}}",
+      "parts": {
+        "termination": "sınavı {{count}} kez güvenlik ihlali nedeniyle otomatik sonlandırıldı",
+        "visual": "{{count}} yüz anomalisi tespit edildi",
+        "objectsWithNames": "{{count}} kez kamerada şüpheli nesne ({{names}}) görüldü",
+        "objectsWithoutNames": "{{count}} kez kamerada şüpheli nesne görüldü",
+        "navigation": "{{count}} kez sınav sayfasından uzaklaştı",
+        "copy": "{{count}} kez kopya davranışı denedi",
+        "environment": "{{count}} kez yüksek ses kaydedildi"
+      },
+      "objectNames": {
+        "phone": "telefon",
+        "tablet": "tablet",
+        "laptop": "laptop",
+        "headphones": "kulaklık"
+      },
+      "suffix": {
+        "CHEATING_LIKELY": " Manuel inceleme şiddetle önerilir.",
+        "HIGH_RISK": " Manuel inceleme önerilir.",
+        "SUSPICIOUS": " Dikkatli inceleme önerilir."
+      }
+    },
+    "relativeTime": {
+      "seconds": "{{count}} sn önce",
+      "minutes": "{{count}} dk önce",
+      "hours": "{{count}} sa önce",
+      "days": "{{count}} gün önce"
+    },
+    "drawer": {
+      "studentDetailLabel": "Öğrenci Detayı",
+      "loading": "Yükleniyor...",
+      "loadError": "Event'ler yüklenemedi.",
+      "totalEventCount": "Toplam Olay",
+      "sessionCount": "Oturum",
+      "lastActivity": "Son Aktivite",
+      "eventCategoriesTitle": "Olay Kategorileri",
+      "severityDistTitle": "Severity Dağılımı",
+      "rawTimelineTitle": "Detaylı Zaman Çizelgesi (Forensik)",
+      "eventCount": "{{count}} olay",
+      "severityLabel": "Severity {{value}}",
+      "riskScoreOutOf": "/ 200 risk skoru",
+      "noEvents": "Bu öğrenci için event kaydı yok."
+    }
+  },
+  "adminFaceEnrollments": {
+    "title": "Yüz Kayıt Yönetimi",
+    "subtitle": "Öğrenci kimlik doğrulama başvurularını inceleyin ve onaylayın",
+    "backToAdmin": "Admin Paneline Dön",
+    "refresh": "Yenile",
+    "loadError": "Kayıtlar yüklenemedi",
+    "empty": "Bu kategoride kayıt bulunamadı",
+    "tabs": {
+      "pending": "Bekleyen",
+      "approved": "Onaylanan",
+      "rejected": "Reddedilen",
+      "all": "Tümü"
+    },
+    "card": {
+      "userIdLabel": "Kullanıcı ID:",
+      "appliedLabel": "Başvuru:",
+      "noScore": "Skor hesaplanamadı",
+      "score": "%{{score}} eşleşme",
+      "lowScoreWarning": "Benzerlik skoru düşük! Fotoğrafları dikkatlice inceleyin. Kimlik kartı ile selfie uyuşmuyor olabilir.",
+      "rejectionReasonLabel": "Red nedeni:",
+      "approve": "Onayla",
+      "reject": "Reddet"
+    },
+    "photo": {
+      "idCard": "Kimlik Kartı",
+      "selfie": "Selfie",
+      "loadFailed": "Yüklenemedi",
+      "noPhoto": "Fotoğraf yok"
+    },
+    "rejectDialog": {
+      "title": "Başvuruyu Reddet",
+      "descSuffix": " kullanıcısının yüz kaydı reddedilecek. Lütfen bir neden belirtin.",
+      "reasonLabel": "Red nedeni",
+      "reasonPlaceholder": "Örn: Kimlik kartı fotoğrafı okunamıyor, selfie bulanık...",
+      "reasonRequired": "Red nedeni zorunludur",
+      "cancel": "Vazgeç",
+      "reject": "Reddet",
+      "rejecting": "Reddediliyor..."
+    },
+    "snack": {
+      "approved": "{{username}} başarıyla onaylandı ✅",
+      "rejected": "{{username}} reddedildi",
+      "approveError": "Onaylama başarısız",
+      "rejectError": "Reddetme başarısız"
+    }
+  }
+}

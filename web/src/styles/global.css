@@ -1,0 +1,128 @@
+/* =========================================================
+   GLOBAL RESET & TOKENS (GSS)
+   - Single source of truth for global styles
+========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================================
+   DESIGN TOKENS (CSS VARIABLES)
+========================================================= */
+:root {
+  /* Light */
+  --bg-main: #f5f7fb;
+  --bg-paper: #ffffff;
+  --bg-soft: #eef2ff;
+
+  --text-main: #0f172a;     /* slate-900 */
+  --text-muted: #475569;    /* slate-600 */
+
+  --border-main: #e5e7eb;   /* gray-200 */
+  --primary: #2563eb;       /* blue-600 */
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.10);
+
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+}
+
+/* =========================================================
+   DARK MODE TOKENS
+   body.dark class is toggled in main.jsx
+========================================================= */
+body.dark {
+  --bg-main: #0b1220;
+  --bg-paper: #0f172a;
+  --bg-soft: #020617;
+
+  --text-main: #e5e7eb;     /* slate-200 */
+  --text-muted: #94a3b8;    /* slate-400 */
+
+  --border-main: #1e293b;   /* slate-800 */
+  --primary: #60a5fa;       /* blue-400 */
+
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.60);
+}
+
+/* =========================================================
+   BASE
+========================================================= */
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+
+  line-height: 1.55;
+  font-size: 15px;
+
+  transition: background-color var(--transition-base),
+    color var(--transition-base);
+}
+
+/* Typography tweaks (MUI already handles most) */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+/* Links */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Selection */
+::selection {
+  background: rgba(37, 99, 235, 0.25);
+  color: var(--text-main);
+}
+
+/* Scrollbar (desktop polish) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+body.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+}
+
+/* Utility */
+.hidden { display: none !important; }
+.center { display: grid; place-items: center; }

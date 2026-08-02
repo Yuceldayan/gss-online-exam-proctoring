@@ -1,0 +1,673 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "refresh": "Refresh",
+    "back": "Back",
+    "submit": "Submit",
+    "approve": "Approve",
+    "reject": "Reject",
+    "clear": "Clear",
+    "close": "Close",
+    "show": "Show",
+    "hide": "Hide",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "roles": {
+    "ADMIN": "Administrator",
+    "TEACHER": "Instructor",
+    "STUDENT": "Student",
+    "GUEST": "Guest"
+  },
+  "nav": {
+    "sections": {
+      "main": "Main Menu",
+      "student": "Student Actions",
+      "teacher": "Instructor",
+      "admin": "System Management"
+    },
+    "dashboard": "Dashboard",
+    "myExams": "My Exams",
+    "myFace": "My Face Enrollment",
+    "questionBank": "Question Bank",
+    "examManagement": "Exam Management",
+    "assessment": "Assessment",
+    "adminPanel": "Admin Panel",
+    "profile": "My Profile",
+    "settings": "Settings",
+    "logout": "Log Out",
+    "darkMode": "Dark Theme",
+    "lightMode": "Light Theme",
+    "language": "Language",
+    "appTitle": "GSS",
+    "appSubtitle": "Secure Exam System",
+    "loadingUser": "Loading..."
+  },
+  "pageTitles": {
+    "dashboard": "Dashboard",
+    "profile": "My Profile",
+    "settings": "Settings",
+    "myExams": "My Exams",
+    "myFace": "My Face Enrollment",
+    "adminPanel": "Admin Panel",
+    "adminFaceEnrollments": "Face Enrollment Management",
+    "teacherQuestions": "Question Bank",
+    "teacherExams": "Exam Management",
+    "teacherAssessments": "Assessment & Grading",
+    "default": "Secure Exam System"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "intro": "Quickly access your most-used screens based on your role.",
+    "stats": {
+      "session": "Session",
+      "sessionActive": "Active",
+      "role": "Role",
+      "activeExams": "Active Exams",
+      "activeExamsValue": "{{count}} active"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "admin": {
+        "panel": {
+          "title": "Admin Panel",
+          "desc": "User management, roles and system settings"
+        },
+        "faceEnrollments": {
+          "title": "Face Enrollment Approvals",
+          "desc": "Review pending face enrollment requests"
+        }
+      },
+      "teacher": {
+        "exams": {
+          "title": "Exam Management",
+          "desc": "Create exams, add/remove questions, publish/close"
+        },
+        "questions": {
+          "title": "Question Bank",
+          "desc": "Add/edit questions with options, images, code blocks"
+        },
+        "assessments": {
+          "title": "Assessment",
+          "desc": "Review student answers and grade them"
+        }
+      },
+      "student": {
+        "exams": {
+          "title": "My Exams",
+          "desc": "View assigned exams, enter when the time comes"
+        },
+        "faceEnrollment": {
+          "title": "Face Enrollment",
+          "desc": "View and update your face recognition enrollment"
+        }
+      }
+    },
+    "studentExams": {
+      "title": "My Exams",
+      "loading": "Loading exams...",
+      "loadError": "Could not load exams.",
+      "columns": {
+        "active": "Active",
+        "upcoming": "Upcoming",
+        "past": "Past",
+        "emptyActive": "No active exams.",
+        "emptyUpcoming": "No upcoming exams.",
+        "emptyPast": "No past exams."
+      },
+      "actions": {
+        "enter": "Enter Exam",
+        "resume": "Resume",
+        "submitted": "Submitted",
+        "expired": "Expired",
+        "waiting": "Wait",
+        "starting": "Starting..."
+      },
+      "fields": {
+        "start": "Start",
+        "end": "End"
+      }
+    }
+  },
+  "login": {
+    "title": "GSS Panel",
+    "subtitle": "Secure login • Role-based access",
+    "usernameLabel": "Username / Student ID",
+    "passwordLabel": "Password",
+    "submit": "Sign In",
+    "submitting": "Signing in...",
+    "forgotPassword": "Forgot password",
+    "themeLabel": "Theme",
+    "testAccountsTitle": "Test Accounts",
+    "testAccountsDesc": "admin_test1 / teacher_test1 / student ID — password: <b>123456</b>",
+    "support": "Support",
+    "workingHours": "Working hours",
+    "lightTheme": "Light theme",
+    "darkTheme": "Dark theme",
+    "errors": {
+      "usernameRequired": "Username cannot be empty",
+      "usernameMin": "At least 3 characters",
+      "passwordRequired": "Password cannot be empty",
+      "passwordShort": "Password is too short",
+      "capsLockOn": "Caps Lock may be on",
+      "tokenError": "Token not received (check backend response format)",
+      "loginFailed": "Login failed. Check backend response format."
+    }
+  },
+  "forgotPassword": {
+    "title": "Forgot Password",
+    "subtitle": "Admin-approved password reset",
+    "description": "Enter your username <b>(for ADMIN/TEACHER)</b> or student ID <b>(for STUDENT)</b>. Your request will be sent to admin approval. Once approved, your password will be reset to <b>123456</b> and you can log in and set a new one.",
+    "identifierLabel": "Username / Student ID",
+    "submit": "Send Request",
+    "submitting": "Sending...",
+    "backToLogin": "Back to Login",
+    "successTitle": "Request Received",
+    "successMessage": "Your password reset request has been sent to admin. Once approved, your password will be reset to <b>123456</b> and you'll be able to log in. After login, you can set a new password from profile settings.",
+    "newRequest": "Send Another Request",
+    "securityNoteTitle": "Security note",
+    "securityNoteText": "Per GDPR and security policy, password reset requests require admin approval. The request message is identical whether the user exists in the system or not.",
+    "errors": {
+      "identifierRequired": "Username or student ID cannot be empty",
+      "identifierMin": "At least 3 characters",
+      "submitFailed": "Request failed. Please try again."
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "loading": "Loading profile...",
+    "openSettings": "Settings",
+    "accountInfo": "Account Information",
+    "fields": {
+      "fullName": "Full Name",
+      "username": "Username",
+      "studentNumber": "Student ID",
+      "role": "Role",
+      "userId": "User ID"
+    },
+    "changePassword": {
+      "title": "Change Password",
+      "subtitle": "Update periodically for your security",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "newPasswordConfirm": "New Password (Confirm)",
+      "newPasswordHelper": "At least 6 characters",
+      "submit": "Update Password",
+      "submitting": "Updating...",
+      "clear": "Clear",
+      "success": "Your password has been updated successfully.",
+      "errors": {
+        "currentRequired": "Enter your current password.",
+        "newRequired": "Enter your new password.",
+        "newShort": "New password must be at least 6 characters.",
+        "newSameAsOld": "New password cannot be the same as the old one.",
+        "confirmMismatch": "Password confirmation does not match.",
+        "submitFailed": "Could not update password. Please try again.",
+        "passwordMismatch": "Passwords do not match"
+      }
+    },
+    "stats": {
+      "loading": "Loading statistics...",
+      "admin": {
+        "totalUsers": "Total Users",
+        "totalUsersBreakdown": "{{admins}} admins · {{teachers}} teachers · {{students}} students",
+        "pendingFaceEnrollments": "Pending Face Enrollments",
+        "pendingFaceEnrollmentsDesc": "Awaiting approval",
+        "pendingPasswordResets": "Password Requests",
+        "pendingPasswordResetsDesc": "Pending",
+        "totalExams": "Total Exams",
+        "totalExamsDesc": "Across the system"
+      },
+      "teacher": {
+        "myExamsTotal": "Total Exams",
+        "myExamsTotalDesc": "Exams in the system",
+        "myExamsActive": "Active Exams",
+        "myExamsActiveDesc": "Currently running",
+        "myQuestionsTotal": "Question Bank",
+        "myQuestionsTotalDesc": "Saved questions"
+      },
+      "student": {
+        "myAssignmentsTotal": "Assigned Exams",
+        "myAssignmentsTotalDesc": "Total",
+        "myAssignmentsCompleted": "Completed",
+        "myAssignmentsCompletedDesc": "Finished exams",
+        "faceEnrollment": "Face Enrollment",
+        "faceEnrollmentDesc": "Current status",
+        "faceStatus": {
+          "APPROVED": "Approved",
+          "PENDING": "Pending",
+          "REJECTED": "Rejected",
+          "NONE": "Not done"
+        }
+      }
+    }
+  },
+  "settings": {
+    "header": "General Settings",
+    "title": "Settings",
+    "subtitle": "Manage app preferences and account security from this page",
+    "appearance": {
+      "title": "Appearance",
+      "subtitle": "Choose light or dark theme",
+      "themeMode": "Theme Mode",
+      "current": "Current",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "language": {
+      "title": "Language",
+      "subtitle": "Interface language",
+      "interfaceLanguage": "Interface Language",
+      "current": "Current",
+      "turkish": "Türkçe",
+      "english": "English",
+      "changed": "Language changed"
+    },
+    "account": {
+      "title": "Account",
+      "subtitle": "Security and account actions",
+      "changePassword": "Change Password",
+      "changePasswordDesc": "Update periodically for your account's security",
+      "goToProfile": "Go to My Profile",
+      "deleteAccount": "Delete Account",
+      "deleteAccountDesc": "Per GDPR, system admin approval is required to permanently delete your data",
+      "deleteAccountAction": "Submit Request",
+      "deleteAccountAlert": "To delete your account, you need to contact the system administrator.\n\nPer GDPR, your data is archived; a written request is required for permanent deletion."
+    }
+  },
+  "examLobby": {
+    "steps": {
+      "consent": "Consent",
+      "devices": "Device Check",
+      "identity": "Identity Check",
+      "start": "Start"
+    },
+    "enrollment": {
+      "checking": "Checking face enrollment status...",
+      "errorTitle": "Could Not Check Face Enrollment",
+      "errorDesc": "A problem occurred while connecting to the server. Check your network connection and try again. If the problem persists, check your face enrollment from the profile page.",
+      "retry": "Retry"
+    },
+    "backToExams": "Back to My Exams",
+    "title": "Pre-Exam Preparation",
+    "intro": "Complete the 4 steps before starting the exam. The timer starts when you press \"Start Exam\" in the final step.",
+    "consent": {
+      "title": "GDPR Disclosure and Explicit Consent",
+      "asDataSubject": "As the data subject,",
+      "intro": "I accept that during this online exam, the following personal data will be processed to ensure exam security and detect cheating/fraud attempts:",
+      "dataPoints": {
+        "webcam": "My webcam image (periodic photos during the exam)",
+        "mic": "Microphone sound level (for audio detection, not raw recording)",
+        "browser": "My browser / tab / window behavior",
+        "network": "My IP address and browser information",
+        "face": "My reference face photo for identity verification"
+      },
+      "policyPrefix": "Collected data is used ",
+      "policyEmphasis": "only for exam security",
+      "policySuffix": " and is deleted 90 days after the exam result is finalized. It is not shared with third parties. I can contact the institution to learn my rights under GDPR Article 11.",
+      "warning": "If you do not consent, you cannot enter the exam.",
+      "checkbox": "I have read and accept the consent text above.",
+      "saving": "Saving...",
+      "next": "Continue",
+      "saveError": "Consent could not be saved."
+    },
+    "devices": {
+      "title": "Device and Permission Check",
+      "camera": "Camera",
+      "mic": "Microphone",
+      "fullscreen": "Fullscreen support",
+      "multiMonitor": "Multiple monitors detected — using a side screen is considered a violation",
+      "singleMonitor": "Single monitor",
+      "monitorAck": "Multiple monitors detected. I accept that I will only use this screen during the exam, and that looking at the second screen will be considered a security violation.",
+      "requesting": "Requesting permissions...",
+      "grantPermission": "Grant Camera and Microphone Permission",
+      "next": "Continue",
+      "permissionError": "Camera/microphone permission denied. You must grant permission to continue with the exam. Allow access from browser settings and try again.",
+      "rowStatus": {
+        "ok": "OK",
+        "warning": "Attention",
+        "pending": "Not yet done"
+      }
+    },
+    "identity": {
+      "title": "Identity Verification",
+      "instruction": "Position your face in the center of the camera, ensure good lighting, and press \"Take Photo\".",
+      "matchSuccess": "Identity verified. (Match score: {{score}}%)",
+      "matchFailed": "No match found: {{reason}}",
+      "unknownReason": "unknown",
+      "retake": "Retake",
+      "verifying": "Verifying...",
+      "capture": "Take Photo",
+      "cameraNotReady": "Camera is not ready yet. Wait a few seconds and try again.",
+      "verifyError": "Identity verification failed."
+    },
+    "start": {
+      "title": "You're Ready!",
+      "intro": "When you press \"Start Exam\", you will enter fullscreen mode and your timer will begin. Exiting fullscreen will be recorded as a security violation.",
+      "chips": {
+        "consent": "Consent given",
+        "devices": "Camera/Microphone",
+        "identity": "Identity verified"
+      },
+      "starting": "Starting...",
+      "startExam": "Start Exam",
+      "fullscreenError": "Could not enter fullscreen. Refresh the page and try again.",
+      "fullscreenNotSupported": "Your browser does not support fullscreen mode. Please use a modern browser (latest Chrome/Firefox/Edge).",
+      "startError": "Exam could not be started."
+    }
+  },
+  "studentProfile": {
+    "title": "My Profile & Face Recognition",
+    "subtitle": "Face enrollment and password management for exam security",
+    "goBack": "Go Back",
+    "loadingStatus": "Could not load enrollment status.",
+    "statusBanner": {
+      "needApprovalTitle": "Your face enrollment must be approved before you can enter exams.",
+      "needApprovalDesc": "Your enrollment is awaiting admin approval. Once approved, you can enter exams.",
+      "rejectedTitle": "Your face enrollment was rejected.",
+      "rejectedReasonLabel": "Reason:",
+      "rejectedRetryAgain": "Please re-apply.",
+      "rejectedRetryDesc": "You can re-apply.",
+      "notEnrolledTitle": "You must complete face enrollment before entering exams.",
+      "notEnrolledDesc": "You will need to take a selfie along with your ID card.",
+      "noEnrollmentYet": "You do not have a face enrollment yet. You must enroll to take exams.",
+      "approvedTitle": "Your face enrollment is approved.",
+      "approvedDesc": "You can enter exams. If needed, you can start a new enrollment below.",
+      "pendingTitle": "Your face enrollment is awaiting admin approval.",
+      "pendingScoreLabel": "ID vs selfie similarity score:"
+    },
+    "enrollment": {
+      "sectionTitle": "Face Recognition Enrollment",
+      "introPrefix": "For enrollment we will capture your ",
+      "introIdCard": "ID card",
+      "introAnd": " and ",
+      "introSelfie": "selfie",
+      "introSuffix": ". The two photos are compared by the Python service and sent to admin approval.",
+      "startNew": "Start Enrollment",
+      "startAgain": "Restart Enrollment",
+      "steps": {
+        "idCard": "ID Card",
+        "selfie": "Selfie",
+        "preview": "Preview & Submit"
+      },
+      "stepIdCard": {
+        "title": "1. Hold your ID card to the camera",
+        "desc": "Make sure the photo side of your ID is well lit and readable. Place the card inside the rectangle frame."
+      },
+      "stepSelfie": {
+        "title": "2. Take a selfie",
+        "desc": "Position your face inside the oval frame. Don't close your eyes or wear glasses that reflect light. Make sure you're in a well-lit place."
+      },
+      "stepPreview": {
+        "title": "3. Preview — check the photos",
+        "info": "When you submit, the Python service will compare the two faces and your enrollment will be sent to admin approval. You cannot enter exams until approved."
+      },
+      "cards": {
+        "idCardTitle": "ID Card",
+        "selfieTitle": "Selfie",
+        "noPhoto": "(no photo)"
+      },
+      "actions": {
+        "cancel": "Cancel",
+        "capture": "Capture",
+        "retake": "Retake",
+        "next": "Continue",
+        "back": "Back",
+        "submitting": "Submitting...",
+        "submit": "Submit for Approval"
+      },
+      "cameraOff": "Camera off",
+      "errors": {
+        "bothRequired": "Both photos are required.",
+        "cameraAccess": "Could not access camera. Check browser permissions: ",
+        "submitFailed": "Enrollment failed."
+      },
+      "successFallback": "Your face enrollment was successfully created and sent to admin approval."
+    },
+    "changePassword": {
+      "title": "Change Password",
+      "fields": {
+        "current": "Current Password",
+        "new": "New Password",
+        "confirm": "New Password (Confirm)",
+        "newHelper": "At least 6 characters"
+      },
+      "submitting": "Updating...",
+      "submit": "Update Password",
+      "success": "Password updated successfully.",
+      "errors": {
+        "allFieldsRequired": "Fill in all fields.",
+        "mismatch": "New passwords do not match.",
+        "tooShort": "New password must be at least 6 characters.",
+        "submitFailed": "Could not change password."
+      }
+    }
+  },
+  "teacherProctoringPanel": {
+    "loading": "Loading risk data...",
+    "loadError": "Could not load risk data.",
+    "refresh": "Refresh",
+    "header": {
+      "label": "Exam Risk Panel",
+      "examFallback": "Exam #{{examId}}",
+      "studentCountAndSort": "{{count}} students · Sorted by risk score"
+    },
+    "thresholdsLegend": "Risk thresholds (server-side, explainable rule)",
+    "filters": {
+      "searchPlaceholder": "Search student...",
+      "statusLabel": "Status",
+      "statusAll": "All",
+      "sortLabel": "Sort",
+      "sortRiskDesc": "Risk high → low",
+      "sortRiskAsc": "Risk low → high",
+      "sortEventCount": "Event count",
+      "sortUsername": "Name (A→Z)"
+    },
+    "table": {
+      "emptyNoData": "No proctoring records for this exam yet.",
+      "emptyFiltered": "No students match the criteria.",
+      "headers": {
+        "student": "Student",
+        "riskScore": "Risk Score",
+        "status": "Status",
+        "events": "Events",
+        "sessions": "Sessions",
+        "lastActivity": "Last Activity",
+        "action": "Action"
+      },
+      "studentIdLabel": "ID:",
+      "openDetail": "Open detail panel",
+      "footerCount": "Showing {{shown}} / {{total}} students · Click row → detail"
+    },
+    "risk": {
+      "outOf200": "/ 200"
+    },
+    "summaryCard": {
+      "percentOfTotal": "{{pct}}% of total"
+    },
+    "categoryCard": {
+      "countTimes": "{{count}} times",
+      "noDetection": "No detection",
+      "latest": "· Latest: {{time}}"
+    },
+    "subtypeRow": {
+      "latest": "Latest: {{time}}"
+    },
+    "status": {
+      "NORMAL": {
+        "label": "Normal",
+        "description": "Normal behavior (0–49)"
+      },
+      "SUSPICIOUS": {
+        "label": "Suspicious",
+        "description": "Review carefully (50–99)"
+      },
+      "HIGH_RISK": {
+        "label": "High Risk",
+        "description": "Manual review required (100–149)"
+      },
+      "CHEATING_LIKELY": {
+        "label": "Cheating Likely",
+        "description": "Consider exam cancellation (150+)"
+      }
+    },
+    "severity": {
+      "critical": "Very High",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low",
+      "info": "Log"
+    },
+    "eventCategories": {
+      "termination": {
+        "label": "Exam Termination",
+        "description": "Security violation limit exceeded, exam auto-closed"
+      },
+      "visual": {
+        "label": "Face Anomalies",
+        "description": "Violations detected via camera face recognition (InsightFace)"
+      },
+      "objects": {
+        "label": "Suspicious Objects",
+        "description": "Prohibited/suspicious devices detected in camera (YOLOv8-OIV7)"
+      },
+      "navigation": {
+        "label": "Page Navigation",
+        "description": "Student moved away from exam page or exited fullscreen"
+      },
+      "copy": {
+        "label": "Copy Behavior",
+        "description": "Copy, cut, paste or blocked shortcut attempt"
+      },
+      "environment": {
+        "label": "Environment Sound",
+        "description": "Loud sound detected via microphone (talking, noise)"
+      },
+      "info": {
+        "label": "Information",
+        "description": "Low priority records (return-to-window events)"
+      }
+    },
+    "eventTypes": {
+      "FULLSCREEN_VIOLATION_TERMINATED": "Fullscreen violation limit exceeded (3/3)",
+      "IDENTITY_MISMATCH": "Identity mismatch (different person)",
+      "MULTI_FACE": "Multiple people detected",
+      "FACE_MISSING": "Face not visible in camera",
+      "PHONE_DETECTED": "Phone appeared in camera",
+      "TABLET_DETECTED": "Tablet appeared in camera",
+      "HEADPHONES_DETECTED": "Headphones detected",
+      "FULLSCREEN_EXIT": "Exited fullscreen",
+      "FULLSCREEN_REENTER_FAILED": "Could not re-enter fullscreen (after warning)",
+      "WINDOW_BLUR": "Lost window focus (alt-tab etc.)",
+      "PAGE_HIDDEN": "Tab changed or window minimized",
+      "RIGHT_CLICK_ATTEMPT": "Right-click attempt (tried to open menu)",
+      "COPY_ATTEMPT": "Copy attempt (Ctrl+C)",
+      "PASTE_ATTEMPT": "Paste attempt (Ctrl+V)",
+      "CUT_ATTEMPT": "Cut attempt (Ctrl+X)",
+      "KEYBOARD_SHORTCUT_BLOCKED": "Tried to use blocked shortcut (DevTools, etc.)",
+      "AUDIO_SPIKE": "Loud sound detected",
+      "LAPTOP_DETECTED": "Laptop detected in camera",
+      "AUDIO_SUSTAINED_NOISE": "Sustained noise detected (possible talking)",
+      "AUDIO_MIC_OFF": "Microphone is off",
+      "WINDOW_FOCUS": "Returned to window"
+    },
+    "verdict": {
+      "noEvents": "This student has no event records yet.",
+      "noViolations": "This student produced {{count}} events but no significant violation is observed.{{suffix}}",
+      "studentTemplate": "Student {{actions}}.{{suffix}}",
+      "parts": {
+        "termination": "had the exam auto-terminated {{count}} time(s) due to security violation",
+        "visual": "had {{count}} face anomaly detection(s)",
+        "objectsWithNames": "had {{count}} suspicious object ({{names}}) detection(s) in camera",
+        "objectsWithoutNames": "had {{count}} suspicious object detection(s) in camera",
+        "navigation": "left the exam page {{count}} time(s)",
+        "copy": "attempted copy behavior {{count}} time(s)",
+        "environment": "had {{count}} loud sound recording(s)"
+      },
+      "objectNames": {
+        "phone": "phone",
+        "tablet": "tablet",
+        "headphones": "headphones",
+        "laptop": "laptop"
+      },
+      "suffix": {
+        "CHEATING_LIKELY": " Manual review is strongly recommended.",
+        "HIGH_RISK": " Manual review is recommended.",
+        "SUSPICIOUS": " Careful review is recommended."
+      }
+    },
+    "relativeTime": {
+      "seconds": "{{count}}s ago",
+      "minutes": "{{count}}m ago",
+      "hours": "{{count}}h ago",
+      "days": "{{count}}d ago"
+    },
+    "drawer": {
+      "studentDetailLabel": "Student Detail",
+      "loading": "Loading...",
+      "loadError": "Could not load events.",
+      "totalEventCount": "Total Events",
+      "sessionCount": "Sessions",
+      "lastActivity": "Last Activity",
+      "eventCategoriesTitle": "Event Categories",
+      "severityDistTitle": "Severity Distribution",
+      "rawTimelineTitle": "Detailed Timeline (Forensics)",
+      "eventCount": "{{count}} events",
+      "severityLabel": "Severity {{value}}",
+      "riskScoreOutOf": "/ 200 risk score",
+      "noEvents": "No event records for this student."
+    }
+  },
+  "adminFaceEnrollments": {
+    "title": "Face Enrollment Management",
+    "subtitle": "Review and approve student identity verification applications",
+    "backToAdmin": "Back to Admin Panel",
+    "refresh": "Refresh",
+    "loadError": "Could not load enrollments",
+    "empty": "No records found in this category",
+    "tabs": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "all": "All"
+    },
+    "card": {
+      "userIdLabel": "User ID:",
+      "appliedLabel": "Applied:",
+      "noScore": "Score could not be calculated",
+      "score": "{{score}}% match",
+      "lowScoreWarning": "Similarity score is low! Please review the photos carefully. The ID card and selfie may not match.",
+      "rejectionReasonLabel": "Rejection reason:",
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "photo": {
+      "idCard": "ID Card",
+      "selfie": "Selfie",
+      "loadFailed": "Failed to load",
+      "noPhoto": "No photo"
+    },
+    "rejectDialog": {
+      "title": "Reject Application",
+      "descSuffix": "'s face enrollment will be rejected. Please provide a reason.",
+      "reasonLabel": "Rejection reason",
+      "reasonPlaceholder": "Example: ID card photo is unreadable, selfie is blurry...",
+      "reasonRequired": "Rejection reason is required",
+      "cancel": "Cancel",
+      "reject": "Reject",
+      "rejecting": "Rejecting..."
+    },
+    "snack": {
+      "approved": "{{username}} approved successfully ✅",
+      "rejected": "{{username}} rejected",
+      "approveError": "Approval failed",
+      "rejectError": "Rejection failed"
+    }
+  }
+}
