@@ -1,0 +1,9 @@
+# Keep GitHub's language stats honest: this is a Java + Python + JavaScript
+# project, but lock files and vendored assets would otherwise dominate the count.
+package-lock.json    linguist-generated=true
+**/package-lock.json linguist-generated=true
+web/public/**        linguist-vendored=true
+*.sql                linguist-detectable=true
+
+# Normalise line endings
+* text=auto
