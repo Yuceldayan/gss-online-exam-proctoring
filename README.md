@@ -22,6 +22,22 @@ scale — or be swapped — on its own.
 
 ---
 
+## My role
+
+**Sole developer.** This is my final-year project at Harran University. I designed
+the architecture and wrote all three services: the Spring Boot API (13
+controllers, 13 JPA entities, Flyway migrations, JWT security), the React client
+(student, teacher and admin surfaces, bilingual) and the FastAPI computer-vision
+microservice (InsightFace identity verification, YOLOv8 detection, audio
+analysis). No part of it was outsourced or taken from a template.
+
+**On the commit history:** I built this before putting it under version control,
+so it arrives as a single initial commit rather than an incremental history. The
+code is mine — the history simply predates the repository. Everything since is
+tracked normally.
+
+---
+
 ## How proctoring works
 
 **1 · Enrolment.** A student registers a reference face once. `face-service`
